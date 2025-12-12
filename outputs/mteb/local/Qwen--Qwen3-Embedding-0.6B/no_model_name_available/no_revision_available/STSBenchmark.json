@@ -1,0 +1,26 @@
+{
+  "dataset_revision": "b0fddb56ed78048fa8b90373c8a3cfc37b684831",
+  "task_name": "STSBenchmark",
+  "mteb_version": "2.3.10",
+  "scores": {
+    "test": [
+      {
+        "pearson": 0.465485,
+        "spearman": 0.568207,
+        "cosine_pearson": 0.465485,
+        "cosine_spearman": 0.568207,
+        "manhattan_pearson": 0.525753,
+        "manhattan_spearman": 0.566621,
+        "euclidean_pearson": 0.528818,
+        "euclidean_spearman": 0.568218,
+        "main_score": 0.568207,
+        "hf_subset": "default",
+        "languages": [
+          "eng-Latn"
+        ]
+      }
+    ]
+  },
+  "evaluation_time": 3.4093234539031982,
+  "kg_co2_emissions": null
+}

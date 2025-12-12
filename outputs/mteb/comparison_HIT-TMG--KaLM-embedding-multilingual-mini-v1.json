@@ -1,0 +1,66 @@
+{
+  "base_model": "HIT-TMG/KaLM-embedding-multilingual-mini-v1",
+  "local_model": "models/HIT-TMG--KaLM-embedding-multilingual-mini-v1",
+  "tasks": [
+    "STSBenchmark"
+  ],
+  "batch_size": 32,
+  "max_length": 512,
+  "normalize": true,
+  "base_results": [
+    {
+      "dataset_revision": "b0fddb56ed78048fa8b90373c8a3cfc37b684831",
+      "task_name": "STSBenchmark",
+      "mteb_version": "2.3.10",
+      "scores": {
+        "test": [
+          {
+            "pearson": 0.8489052701701392,
+            "spearman": 0.8605948051651808,
+            "cosine_pearson": 0.8489052721191316,
+            "cosine_spearman": 0.8605948051651808,
+            "manhattan_pearson": 0.8555315692580867,
+            "manhattan_spearman": 0.8595295033582918,
+            "euclidean_pearson": 0.8567886280258288,
+            "euclidean_spearman": 0.8606058441229907,
+            "main_score": 0.8605948051651808,
+            "hf_subset": "default",
+            "languages": [
+              "eng-Latn"
+            ]
+          }
+        ]
+      },
+      "evaluation_time": 1.9259750843048096,
+      "kg_co2_emissions": null
+    }
+  ],
+  "local_results": [
+    {
+      "dataset_revision": "b0fddb56ed78048fa8b90373c8a3cfc37b684831",
+      "task_name": "STSBenchmark",
+      "mteb_version": "2.3.10",
+      "scores": {
+        "test": [
+          {
+            "pearson": 0.723293730266799,
+            "spearman": 0.7594196849882472,
+            "cosine_pearson": 0.7232937253464707,
+            "cosine_spearman": 0.7594196849882472,
+            "manhattan_pearson": 0.7529951077970907,
+            "manhattan_spearman": 0.7600275423710143,
+            "euclidean_pearson": 0.7515052668813682,
+            "euclidean_spearman": 0.759438404715,
+            "main_score": 0.7594196849882472,
+            "hf_subset": "default",
+            "languages": [
+              "eng-Latn"
+            ]
+          }
+        ]
+      },
+      "evaluation_time": 2.4606781005859375,
+      "kg_co2_emissions": null
+    }
+  ]
+}

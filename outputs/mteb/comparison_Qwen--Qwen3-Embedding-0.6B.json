@@ -1,0 +1,66 @@
+{
+  "base_model": "Qwen/Qwen3-Embedding-0.6B",
+  "local_model": "models/Qwen--Qwen3-Embedding-0.6B",
+  "tasks": [
+    "STSBenchmark"
+  ],
+  "batch_size": 32,
+  "max_length": 512,
+  "normalize": true,
+  "base_results": [
+    {
+      "dataset_revision": "b0fddb56ed78048fa8b90373c8a3cfc37b684831",
+      "task_name": "STSBenchmark",
+      "mteb_version": "2.3.10",
+      "scores": {
+        "test": [
+          {
+            "pearson": 0.7572038022944376,
+            "spearman": 0.7589873808892466,
+            "cosine_pearson": 0.7572038223862028,
+            "cosine_spearman": 0.7589873808892466,
+            "manhattan_pearson": 0.7742987926686168,
+            "manhattan_spearman": 0.7594289735628786,
+            "euclidean_pearson": 0.7738634772910662,
+            "euclidean_spearman": 0.7590176366590992,
+            "main_score": 0.7589873808892466,
+            "hf_subset": "default",
+            "languages": [
+              "eng-Latn"
+            ]
+          }
+        ]
+      },
+      "evaluation_time": 2.975919485092163,
+      "kg_co2_emissions": null
+    }
+  ],
+  "local_results": [
+    {
+      "dataset_revision": "b0fddb56ed78048fa8b90373c8a3cfc37b684831",
+      "task_name": "STSBenchmark",
+      "mteb_version": "2.3.10",
+      "scores": {
+        "test": [
+          {
+            "pearson": 0.46548498975353236,
+            "spearman": 0.5682072394489551,
+            "cosine_pearson": 0.4654849795919401,
+            "cosine_spearman": 0.5682072394489551,
+            "manhattan_pearson": 0.5257528986565446,
+            "manhattan_spearman": 0.5666212236550782,
+            "euclidean_pearson": 0.5288178363380206,
+            "euclidean_spearman": 0.5682176140992931,
+            "main_score": 0.5682072394489551,
+            "hf_subset": "default",
+            "languages": [
+              "eng-Latn"
+            ]
+          }
+        ]
+      },
+      "evaluation_time": 3.4093234539031982,
+      "kg_co2_emissions": null
+    }
+  ]
+}
